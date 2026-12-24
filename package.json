@@ -1,0 +1,26 @@
+{
+  "name": "community-notice-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Community notice board for Liberia: fast on low-cost phones and slow internet.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "make-admin": "node --disable-warning=ExperimentalWarning scripts/make-admin.js",
+    "seed-demo": "node --disable-warning=ExperimentalWarning scripts/seed-demo.js",
+    "icons": "node scripts/make-icons.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/formbody": "^9.0.2",
+    "@fastify/multipart": "^10.1.10",
+    "fastify": "^5.12.10",
+    "sharp": "^0.35.6",
+    "web-push": "^4.0.0"
+  }
+}
