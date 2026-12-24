@@ -21,6 +21,19 @@ npm run make-admin -- 0886123456
 
 ## Put it online
 
+### On Render
+
+`render.yaml` sets up the server, the permanent disk and HTTPS.
+
+1. Sign in at [dashboard.render.com](https://dashboard.render.com) with GitHub.
+2. Choose **New > Blueprint**, pick this repository and apply. A card is needed: the free plan has no permanent disk.
+3. When it is live, open the `onrender.com` address and create your own account in the app.
+4. In Render, open the service's **Shell** and run `npm run make-admin -- 0886123456` with your number.
+
+For your own domain, add it under the service's Settings, then set `PUBLIC_URL` to `https://your-domain`.
+
+### Anywhere else
+
 It must be on HTTPS: installing the app, offline use and phone alerts do not work without it.
 
 | Variable | Meaning |

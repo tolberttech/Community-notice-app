@@ -8,8 +8,8 @@ export function loadConfig(overrides = {}) {
     host: env.HOST || '0.0.0.0',
     dataDir: path.resolve(env.DATA_DIR || 'data'),
     // Public address, e.g. https://notice.example.lr. Used in shared links,
-    // and decides whether login cookies are HTTPS-only.
-    publicUrl: (env.PUBLIC_URL || '').replace(/\/+$/, ''),
+    // and decides whether login cookies are HTTPS-only. Render sets its own.
+    publicUrl: (env.PUBLIC_URL || env.RENDER_EXTERNAL_URL || '').replace(/\/+$/, ''),
     appName: env.APP_NAME || 'Community Notice',
     // Set to 1 when running behind a reverse proxy (nginx, Caddy, a PaaS).
     trustProxy: env.TRUST_PROXY === '1',
